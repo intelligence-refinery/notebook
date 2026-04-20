@@ -1,0 +1,4 @@
+- Streamlining is a useful driver
+	- Reduce [[202604200700-cognitive-load|cognitive load]]
+	- Reduce friction for doing the right things
+		- Exercise, eating right, etc
